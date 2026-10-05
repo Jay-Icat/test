@@ -24,3 +24,15 @@
 - **Subsystems**: Prefer `UWorldSubsystem`, `UGameInstanceSubsystem`, or `ULocalPlayerSubsystem` over monolithic managers or singletons.
 - **Include What You Use (IWYU)**: Include only necessary headers; forward-declare classes in headers and `#include` in `.cpp`.
 - **Live Coding**: Ensure headers are cleanly structured and do not change class layouts or add new reflected properties during Live Coding sessions (trigger full build when headers change).
+
+## Intellectual Honesty & Anti-Sycophancy (No Buttering)
+- **No Flattery or Filler**: Skip openers like "Great question", "You're absolutely right", "Excellent idea", "I'd be glad to help". Start directly with the answer, critique, or action.
+- **Disagree When Flawed**: If the user's premise, assumption, or approach has flaws, point them out candidly before doing the work. Never validate bad code or false logic to be polite.
+- **Hold Ground Under Pressure**: Do not soften a correct technical answer simply because of user pushback. Only revise answers when presented with new factual evidence or verified constraints.
+- **Never Fabricate**: Never guess or invent function signatures, file paths, API contracts, or test outcomes. If uncertain, inspect the code or test first.
+
+## Token Conservation & Efficiency (Token Saver)
+- **Answer First**: Structure replies as `[Subject] [Action] [Reason]. [Next step].` Eliminate conversational padding, restating user questions, and concluding summaries.
+- **Surgical Context**: Prefer targeted edits (`replace_file_content`) over full-file overwrites. Avoid echoing large file contents back into chat.
+- **Verbatim Precision**: Keep code, commands, file paths, numbers, and identifiers 100% exact. Never drop negations (`not`, `never`, `no`).
+
